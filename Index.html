@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEFYING GRAVITY - Morpheus X</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BIOMETRIC LOCK SCREEN OVERLAY -->
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-card">
+      <div class="brand-badge">MORPHEUS X • SECURITY PROTOCOL</div>
+      <h1>Welcome to Morpheus X</h1>
+      <p class="lock-sub">Enter your identity to access the 2065 Commemorative Archives.</p>
+      
+      <div class="input-group">
+        <label for="user-name-input">Write your name:</label>
+        <input type="text" id="user-name-input" placeholder="e.g. Johnpaul" autocomplete="off">
+      </div>
+
+      <div class="scanner-container" id="fp-scanner">
+        <div class="fingerprint-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2a10 10 0 0 0-10 10c0 5.523 4.477 10 10 10s10-4.477 10-10A10 10 0 0 0 12 2zm0 3a7 7 0 0 1 7 7c0 3.866-3.134 7-7 7s-7-3.134-7-7a7 7 0 0 1 7-7zm0 3a4 4 0 0 0-4 4c0 2.209 1.791 4 4 4s4-1.791 4-4a4 4 0 0 0-4-4z"/>
+          </svg>
+        </div>
+        <p class="scan-text">Touch Fingerprint Sensor to Unlock</p>
+      </div>
+      <p id="lock-error" class="lock-error"></p>
+    </div>
+  </div>
+
+  <!-- MAIN APP WRAPPER -->
+  <div id="app-content" class="app-content hidden">
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="swirl-overlay"></div>
+      <div class="hero-content">
+        <div class="brand-badge">MORPHEUS X GLOBAL • 2065 EDITION</div>
+        <h1 class="main-title">DEFYING GRAVITY</h1>
+        <h2 class="sub-title">The Morpheus X Blueprint: From the Red Soil of Nanka to a Trillion-Dollar Dynasty</h2>
+        
+        <!-- DYNAMIC TYPEWRITER GREETING -->
+        <div class="greeting-box">
+          <h3 id="welcome-heading"></h3>
+          <p id="personal-hi"></p>
+        </div>
+
+        <p class="author-tag">By <strong>EZEIKE JOHNPAUL EDOZIE</strong></p>
+        
+        <div class="val-badge">
+          <span>MORPHEUS X NET WORTH SEAL</span>
+          <strong>$1.25 TRILLION USD</strong>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+      <button class="nav-btn active-btn" data-target="overview">Overview</button>
+      <button class="nav-btn" data-target="gallery">X-Gallery</button>
+      <button class="nav-btn" data-target="chapters">Act Structure</button>
+      <button class="nav-btn" data-target="blurb">Back Cover</button>
+      <button class="nav-btn" data-target="final-note">Author's Note</button>
+      <button class="nav-btn" data-target="calculator">X-Calculator</button>
+      <button class="nav-btn" data-target="gala">2065 VIP Pass</button>
+      <button id="relock-btn" class="lock-btn">Lock App</button>
+    </nav>
+
+    <main class="container">
+
+      <!-- OVERVIEW SECTION -->
+      <section id="overview" class="content-card active">
+        <h2>Book Summary & Legacy</h2>
+        <hr class="gold-hr">
+        <p class="quote">"Poverty is a temporary state. Vision is eternal. Your net worth isn't just the money; it’s the fact that you turned a 100-level failure into a trillion-dollar family tree."</p>
+        
+        <div class="grid-2">
+          <div class="info-box">
+            <h3>The Pillars of Morpheus X</h3>
+            <ul>
+              <li><strong>Ethan Alexander:</strong> Chief Executive, Engineering</li>
+              <li><strong>Noah Gabriel:</strong> Chief Surgeon, Morpheus Health</li>
+              <li><strong>Daniel Xavier:</strong> Lead Pilot & Director, Aviation</li>
+              <li><strong>Sophia Isabella:</strong> General Counsel, Legal</li>
+              <li><strong>Amara Destiny:</strong> Lead Architect, Lunar Division</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Historical Archives (2065)</h3>
+            <p><strong>Founder:</strong> Ezeike Johnpaul Edozie</p>
+            <p><strong>Roots:</strong> Nanka, Anambra State, Nigeria</p>
+            <p><strong>Spiritual Anchor:</strong> Roman Catholic</p>
+            <p><strong>Academic Turnaround:</strong> 4.90 CGPA (Civil Engineering)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEDIA GALLERY SECTION -->
+      <section id="gallery" class="content-card">
+        <h2>Morpheus X Empire Gallery</h2>
+        <hr class="gold-hr">
+        <p class="gallery-intro">Visual archives of Morpheus X global architecture, vehicles, and private luxury estates:</p>
+        
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Morpheus X Multi-Swirl Tower">
+            <div class="gallery-info">
+              <h3>Morpheus Tower One</h3>
+              <p>Multi-Swirl Headquarters, 150 Floors (Global HQ)</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Morpheus X Smart Estate">
+            <div class="gallery-info">
+              <h3>Nanka Dynasty Estate</h3>
+              <p>Autonomous Bio-Dome Luxury Villa</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" alt="Morpheus X Hypercar">
+            <div class="gallery-info">
+              <h3>Morpheus X-1 Hypercar</h3>
+              <p>Hydrogen-Powered Executive Fleet Vehicle</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Morpheus X Grand Hotel">
+            <div class="gallery-info">
+              <h3>The Grand Swirl Hotel</h3>
+              <p>7-Star Global Resort & Conference Deck</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT STRUCTURE SECTION -->
+      <section id="chapters" class="content-card">
+        <h2>The 6 Acts of Ascent</h2>
+        <hr class="gold-hr">
+        <div class="act-container">
+          <div class="act-card">
+            <span class="act-num">ACT I</span>
+            <h3>The Soil Test</h3>
+            <p>Childhood labor in Nanka and the unwavering Catholic foundation laid by Agatha Amaka.</p>
+          </div>
+          <div class="act-card">
+            <span class="act-num">ACT II</span>
+            <h3>Structural Failure</h3>
+            <p>The 100-level setback at UNIZIK: Learning that a crack in the foundation isn't the collapse of the building.</p>
+          </div>
+          <div class="act-card">
+            <span class="act-num">ACT III</span>
+            <h3>The 4.90 Reconstruction</h3>
+            <p>The grueling academic comeback and total mastery of Civil Engineering.</p>
+          </div>
+          <div class="act-card">
+            <span class="act-num">ACT IV</span>
+            <h3>The Dutch Beam</h3>
+            <p>Uniting Nigerian Vision and Netherlands Precision alongside Lotte Van der Berg in the UK.</p>
+          </div>
+          <div class="act-card">
+            <span class="act-num">ACT V</span>
+            <h3>The Multi-Swirl Era</h3>
+            <p>Erecting Morpheus X Tower One and establishing the five corporate dynasty pillars.</p>
+          </div>
+          <div class="act-card">
+            <span class="act-num">ACT VI</span>
+            <h3>Escape Velocity</h3>
+            <p>Surpassing $1.2 Trillion USD in valuation and defying the pull of poverty forever.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BACK COVER SECTION -->
+      <section id="blurb" class="content-card">
+        <h2>The Official Back Cover</h2>
+        <hr class="gold-hr">
+        <blockquote class="blurb-box">
+          <p>They told him the earth was too heavy to lift. They told him a 100-level failure was a permanent mark. They were wrong.</p>
+          <p><strong>Ezeike Johnpaul Edozie</strong> didn't just build skyscrapers; he built a portal out of the impossible. Born into the red dust of Nanka, anchored by a mother’s prayers and a Catholic soul, he turned a moment of academic collapse into the blueprint for a global empire.</p>
+          <p>Today, <strong>Morpheus X</strong> spans the globe and the skies. This is not just a biography; it is a manual for anyone told they weren't enough. It is the story of a man who refused to stay down, who married the world’s best healthcare mind, and who raised a dynasty to lead the future.</p>
+        </blockquote>
+      </section>
+
+      <!-- AUTHOR NOTE SECTION -->
+      <section id="final-note" class="content-card">
+        <h2>Author's Final Note: The Architect’s Charge</h2>
+        <hr class="gold-hr">
+        <div class="note-body">
+          <p>To the young engineer standing where I once stood—listen closely.</p>
+          <p>The world will tell you that a building is made of concrete and steel. They are wrong. A building is made of <strong>willpower</strong>.</p>
+          <p>When I sat in my 100-level classes grieving a setback, I felt the weight of the world's gravity. I remembered the water pails in Nanka and the red dust on my feet. I realized then that <em>failure is not a collapse; it is a soil test.</em> It tells you how deep you need to dig your foundation before you are allowed to touch the clouds.</p>
+          <p>My wealth—the trillions, the towers, the "Multi-Swirl" legacy—is merely the fruit. The root was the labor. The root was the Catholic faith that told me I could rise again. The root was a mother named Agatha who believed in a son who hadn't yet built a single wall.</p>
+          <p>Do not build for money. Build because the earth needs anchors and the sky needs an ascent. Anchor your soul in your struggle, and your ascent will be eternal.</p>
+          <div class="signature">
+            <p><strong>[SIGNED]</strong></p>
+            <h3>Ezeike Johnpaul Edozie</h3>
+            <small>Founder, Morpheus X Conglomerate | January 26, 2065</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- CALCULATOR SECTION -->
+      <section id="calculator" class="content-card">
+        <h2>Morpheus X Vision Calculator</h2>
+        <hr class="gold-hr">
+        <p>Project your target net worth timeline from your student years to 2065:</p>
+        <div class="calc-box">
+          <div class="input-group">
+            <label for="years-input">Years of Engineering Focus (1–50):</label>
+            <input type="number" id="years-input" value="10" min="1" max="50">
+          </div>
+          <button id="calc-btn">Calculate Morpheus Growth</button>
+          <div id="calc-result" class="calc-result"></div>
+        </div>
+      </section>
+
+      <!-- GALA PASS & ACCESS CONTROL SECTION -->
+      <section id="gala" class="content-card">
+        <h2>2065 Grand Gala VIP Pass</h2>
+        <hr class="gold-hr">
+        <div class="ticket">
+          <div class="ticket-header">
+            <span>MORPHEUS X CONGLOMERATE</span>
+            <span>JANUARY 26, 2065</span>
+          </div>
+          <div class="ticket-body">
+            <h3>GRAND HISTORY GALA & BOOK LAUNCH</h3>
+            <p><strong>Location:</strong> Morpheus X Tower (Floor 150)</p>
+            <p><strong>Honoree:</strong> Ezeike Johnpaul Edozie (57th Birthday)</p>
+            
+            <div class="pass-code">
+              <span id="ticket-id">PASS-MPH-2065-001</span>
+              <div class="pass-btn-group">
+                <button id="gen-pass-btn">Generate New VIP Key</button>
+                <button id="enter-vbook-btn" class="gold-action-btn">Enter Gala Portal with Pass Key</button>
+              </div>
+            </div>
+            <p id="pass-access-msg" class="access-msg"></p>
+          </div>
+        </div>
+
+        <!-- HIDDEN COMMEMORATIVE VIP BOOK -->
+        <div id="vip-ebook-portal" class="vip-ebook-portal hidden">
+          
+          <div class="ebook-header">
+            <div class="emblem-box">
+              <div class="emblem">MX</div>
+            </div>
+            <h1>2065 VIP ANNIVERSARY COMMEMORATIVE BOOK</h1>
+            <p class="theme-line">Theme: "Defying Gravity — 40 Years of Global Brilliance (1996–2026–2065)"</p>
+          </div>
+
+          <!-- BOOK CHAPTER 1: WELCOME & EXECUTIVE MESSAGES -->
+          <div class="ebook-chapter">
+            <span class="chap-badge">CHAPTER I</span>
+            <h2>Executive Welcome & Host Address</h2>
+            <p><strong>Host:</strong> Morpheus X Global Board of Governors</p>
+            <p><strong>Master of Ceremony:</strong> Dr. Aris Thorne (Chief Communications Officer)</p>
+            <div class="message-card">
+              <h3>Message from the Founder & CEO</h3>
+              <p>"Welcome esteemed dignitaries, heads of state, and family to our 2065 Commemorative Anniversary. Today, as we evaluate our corporate portfolio surpassing $1.25 Trillion, we remember that every brick of this conglomerate was forged through perseverance, faith, and precision."</p>
+              <p class="signer">— Ezeike Johnpaul Edozie</p>
+            </div>
+          </div>
+
+          <!-- BOOK CHAPTER 2: LIVE STOCK, SHARES & FINANCIAL MARKET SIMULATION -->
+          <div class="ebook-chapter">
+            <span class="chap-badge">CHAPTER II</span>
+            <h2>Morpheus X Capital: Live Share Engine & Valuation Tracker</h2>
+            <p>Real-time analytics of Morpheus X stock holdings ($MXG) floating across global exchanges:</p>
+            
+            <div class="stock-dashboard">
+              <div class="stock-ticker">
+                <div class="ticker-item">
+                  <span>SYMBOL:</span>
+                  <strong>MXG (NYSE / MORPHEUS)</strong>
+                </div>
+                <div class="ticker-item">
+                  <span>CURRENT SHARE PRICE:</span>
+                  <strong id="stock-price">$14,250.00 USD</strong>
+                </div>
+                <div class="ticker-item">
+                  <span>24H CHANGE:</span>
+                  <strong id="stock-change" class="text-green">+3.45% ▲</strong>
+                </div>
+                <div class="ticker-item">
+                  <span>MARKET CAP:</span>
+                  <strong>$1.25 TRILLION</strong>
+                </div>
+              </div>
+
+              <div class="market-chart-box">
+                <h3>Live Market Fluctuation Monitor</h3>
+                <div class="chart-container">
+                  <div class="chart-bar-wrap"><div id="bar-1" class="chart-bar" style="height: 60%;"></div><span>09:00</span></div>
+                  <div class="chart-bar-wrap"><div id="bar-2" class="chart-bar" style="height: 75%;"></div><span>10:00</span></div>
+                  <div class="chart-bar-wrap"><div id="bar-3" class="chart-bar" style="height: 50%;"></div><span>11:00</span></div>
+                  <div class="chart-bar-wrap"><div id="bar-4" class="chart-bar" style="height: 85%;"></div><span>12:00</span></div>
+                  <div class="chart-bar-wrap"><div id="bar-5" class="chart-bar" style="height: 95%;"></div><span>13:00</span></div>
+                </div>
+                <div class="stock-actions">
+                  <button id="simulate-stock-btn">Simulate Market Pulse (Rise / Fall)</button>
+                </div>
+              </div>
+
+              <div class="shares-table-box">
+                <h3>Divisional Share Distribution</h3>
+                <table class="shares-table">
+                  <thead>
+                    <tr>
+                      <th>Division</th>
+                      <th>Total Shares</th>
+                      <th>Valuation</th>
+                      <th>Yield Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Morpheus Civil & Aerospace</td>
+                      <td>40,000,000</td>
+                      <td>$500 Billion</td>
+                      <td class="text-green">High Growth ▲</td>
+                    </tr>
+                    <tr>
+                      <td>Morpheus Global Healthcare</td>
+                      <td>30,000,000</td>
+                      <td>$375 Billion</td>
+                      <td class="text-green">Stable Dividends ▲</td>
+                    </tr>
+                    <tr>
+                      <td>Morpheus AI & Autonomous Tech</td>
+                      <td>20,000,000</td>
+                      <td>$250 Billion</td>
+                      <td class="text-green">Surging ▲</td>
+                    </tr>
+                    <tr>
+                      <td>Lunar Infrastructure Development</td>
+                      <td>10,000,000</td>
+                      <td>$125 Billion</td>
+                      <td class="text-gold">Prime Pioneer ★</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOOK CHAPTER 3: HISTORICAL MILESTONES -->
+          <div class="ebook-chapter">
+            <span class="chap-badge">CHAPTER III</span>
+            <h2>Chronology of Achievements (1996 - 2065)</h2>
+            <div class="timeline-v">
+              <div class="t-item">
+                <span class="t-year">2008</span>
+                <p>Birth of Ezeike Johnpaul Edozie in Anambra State, Nigeria.</p>
+              </div>
+              <div class="t-item">
+                <span class="t-year">2026</span>
+                <p>The Pivotal Turnaround — Mastering Civil Engineering & Software Systems.</p>
+              </div>
+              <div class="t-item">
+                <span class="t-year">2038</span>
+                <p>Establishment of Morpheus Corp and construction of Tower One.</p>
+              </div>
+              <div class="t-item">
+                <span class="t-year">2065</span>
+                <p>Morpheus X Conglomerate valuation breaks $1.25 Trillion USD.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOOK CHAPTER 4: DIGITAL GUEST BOOK & TESTIMONIALS -->
+          <div class="ebook-chapter">
+            <span class="chap-badge">CHAPTER IV</span>
+            <h2>VIP Guest Sign-In & Anniversary Wishes</h2>
+            <div class="guestbook-box">
+              <div class="input-group">
+                <label for="guest-name">Your Dignitary Name / Title:</label>
+                <input type="text" id="guest-name" placeholder="e.g. Ambassador Marcus Vance">
+              </div>
+              <div class="input-group">
+                <label for="guest-msg">Commemorative Message:</label>
+                <input type="text" id="guest-msg" placeholder="Congratulations to Morpheus X on 40 years of excellence...">
+              </div>
+              <button id="sign-guestbook-btn">Sign Digital Guest Book</button>
+
+              <div id="guest-wall" class="guest-wall">
+                <div class="guest-entry">
+                  <strong>Agatha Amaka Edozie:</strong> "God's grace has brought us from Nanka to the highest peaks of the world. So proud of you, my son!"
+                </div>
+                <div class="guest-entry">
+                  <strong>Lotte Van der Berg:</strong> "A stunning blend of engineering rigor and unstoppable vision. Happy 2065 Gala!"
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOOK CHAPTER 5: CLOSING ACKNOWLEDGEMENTS -->
+          <div class="ebook-chapter">
+            <span class="chap-badge">CHAPTER V</span>
+            <h 
